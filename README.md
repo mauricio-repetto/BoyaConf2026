@@ -31,13 +31,14 @@ BoyaConf2026/
 
 ## Archivos en Google Drive
 
-La carpeta de Drive solo contiene la presentación: no hay modelos, datos ni notebooks asociados. La versión original (66,9 MB en Drive) está en Google Slides.
+La carpeta de Drive contiene la presentación y el video de la demo.
 
 **Carpeta raíz:** <https://drive.google.com/drive/folders/1HnOPlIBtMUTMz42iJiuaSFEBRI4fQKyl>
 
 | Recurso | Link |
 |---|---|
 | Slides originales (Google Slides) | [presentación](https://docs.google.com/presentation/d/1k1JXYeW4cSiYYEXgT3ajzVxVKufFE5bKkEEaCun6tEQ/edit) |
+| Video demo | [demo](https://drive.google.com/file/d/1sPUWyzv3oGhxMf6NS014esgrQd6_Q3cV/view?usp=sharing) |
 
 ## Actualizar las slides desde Drive
 
